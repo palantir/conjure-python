@@ -24,27 +24,27 @@ com.google.j2objc:j2objc-annotations:3.1 (1 constraints: b809f1a0)
 
 com.palantir.common:streams:2.18.0 (1 constraints: 3d05473b)
 
-com.palantir.conjure:conjure-api-objects:4.67.0 (2 constraints: 692291e5)
+com.palantir.conjure:conjure-api-objects:4.68.0 (2 constraints: 6b22cee5)
 
-com.palantir.conjure:conjure-generator-common:4.67.0 (2 constraints: 0d143184)
+com.palantir.conjure:conjure-generator-common:4.68.0 (2 constraints: 0f146284)
 
-com.palantir.conjure.java:conjure-lib:8.100.0 (1 constraints: 9b11cbf6)
+com.palantir.conjure.java:conjure-lib:8.107.0 (1 constraints: a211e0f6)
 
-com.palantir.conjure.java.api:errors:2.83.0 (1 constraints: 2510afa9)
+com.palantir.conjure.java.api:errors:2.84.0 (1 constraints: 2610b2a9)
 
-com.palantir.ri:resource-identifier:2.26.0 (1 constraints: 2210a0a9)
+com.palantir.ri:resource-identifier:2.27.0 (1 constraints: 2310a3a9)
 
-com.palantir.safe-logging:logger:3.21.0 (2 constraints: 8d1c26ec)
+com.palantir.safe-logging:logger:3.22.0 (2 constraints: 8e1c53ec)
 
-com.palantir.safe-logging:logger-slf4j:3.21.0 (1 constraints: 310e8e50)
+com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
 
-com.palantir.safe-logging:logger-spi:3.21.0 (2 constraints: 711e42b0)
+com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
 
-com.palantir.safe-logging:preconditions:3.21.0 (7 constraints: c06b7992)
+com.palantir.safe-logging:preconditions:3.22.0 (7 constraints: c46b9c94)
 
-com.palantir.safe-logging:safe-logging:3.21.0 (8 constraints: 3e7e58f7)
+com.palantir.safe-logging:safe-logging:3.22.0 (8 constraints: 447ea2fa)
 
-com.palantir.tokens:auth-tokens:4.13.0 (1 constraints: 20109fa9)
+com.palantir.tokens:auth-tokens:4.15.0 (1 constraints: 2210a5a9)
 
 com.palantir.tritium:tritium-ids:0.128.0 (1 constraints: fe0f9aa6)
 
@@ -74,9 +74,9 @@ org.yaml:snakeyaml:2.5 (1 constraints: 3f178e10)
 
 [Test dependencies]
 
-com.palantir.conjure:conjure-core:4.67.0 (1 constraints: 4305643b)
+com.palantir.conjure:conjure-core:4.68.0 (1 constraints: 4405673b)
 
-com.palantir.syntactic-paths:syntactic-paths:0.24.0 (1 constraints: c00e7766)
+com.palantir.syntactic-paths:syntactic-paths:0.25.0 (1 constraints: c10e7a66)
 
 javax.annotation:javax.annotation-api:1.3.2 (1 constraints: f410f2c2)
 
